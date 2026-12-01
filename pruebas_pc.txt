@@ -1,0 +1,40 @@
+test_limite_20 (test_turbidity.CategorizeTests.test_limite_20) ... ok
+test_limite_5 (test_turbidity.CategorizeTests.test_limite_5) ... ok
+test_limite_50 (test_turbidity.CategorizeTests.test_limite_50) ... ok
+test_sin_referencia (test_turbidity.CategorizeTests.test_sin_referencia) ... ok
+test_resistencias_propuesta (test_turbidity.ConfigTests.test_resistencias_propuesta) ... ok
+test_dispersion (test_turbidity.DispersionTests.test_dispersion) ... ok
+test_dispersion_cero (test_turbidity.DispersionTests.test_dispersion_cero) ... ok
+test_divisor_cero (test_turbidity.DivisorTests.test_divisor_cero) ... ok
+test_divisor_r1_10000_r2_20000 (test_turbidity.DivisorTests.test_divisor_r1_10000_r2_20000) ... ok
+test_excede_referencia_antes_que_el_indice (test_turbidity.EvaluarTests.test_excede_referencia_antes_que_el_indice) ... ok
+test_indice_y_categoria (test_turbidity.EvaluarTests.test_indice_y_categoria) ... ok
+test_limite_superior_valido (test_turbidity.EvaluarTests.test_limite_superior_valido) ... ok
+test_rango_alto_antes_que_cualquier_clasificacion (test_turbidity.EvaluarTests.test_rango_alto_antes_que_cualquier_clasificacion) ... ok
+test_rango_bajo_antes_que_calibrar (test_turbidity.EvaluarTests.test_rango_bajo_antes_que_calibrar) ... ok
+test_referencia_cero (test_turbidity.EvaluarTests.test_referencia_cero) ... ok
+test_similar_a_referencia (test_turbidity.EvaluarTests.test_similar_a_referencia) ... ok
+test_sin_referencia (test_turbidity.EvaluarTests.test_sin_referencia) ... ok
+test_excede_mas_de_5_porciento (test_turbidity.ExcedeReferenciaTests.test_excede_mas_de_5_porciento) ... ok
+test_limite_exacto_sin_exceso (test_turbidity.ExcedeReferenciaTests.test_limite_exacto_sin_exceso) ... ok
+test_no_excede (test_turbidity.ExcedeReferenciaTests.test_no_excede) ... ok
+test_sin_referencia (test_turbidity.ExcedeReferenciaTests.test_sin_referencia) ... ok
+test_index_cero_muestra (test_turbidity.IndexTests.test_index_cero_muestra) ... ok
+test_index_iguales (test_turbidity.IndexTests.test_index_iguales) ... ok
+test_index_mitad (test_turbidity.IndexTests.test_index_mitad) ... ok
+test_index_muestra_sobre_referencia (test_turbidity.IndexTests.test_index_muestra_sobre_referencia) ... ok
+test_index_referencia_cero (test_turbidity.IndexTests.test_index_referencia_cero) ... ok
+test_index_sin_referencia (test_turbidity.IndexTests.test_index_sin_referencia) ... ok
+test_mediana_impar (test_turbidity.MedianaTests.test_mediana_impar) ... ok
+test_mediana_lista_vacia (test_turbidity.MedianaTests.test_mediana_lista_vacia) ... ok
+test_mediana_par (test_turbidity.MedianaTests.test_mediana_par) ... ok
+test_dentro_del_rango (test_turbidity.StatusRangoTests.test_dentro_del_rango) ... ok
+test_fuera_de_rango (test_turbidity.StatusRangoTests.test_fuera_de_rango) ... ok
+test_limite_maximo_inclusive (test_turbidity.StatusRangoTests.test_limite_maximo_inclusive) ... ok
+test_limite_minimo_inclusive (test_turbidity.StatusRangoTests.test_limite_minimo_inclusive) ... ok
+test_revisar_sensor (test_turbidity.StatusRangoTests.test_revisar_sensor) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.004s
+
+OK

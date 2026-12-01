@@ -1,0 +1,216 @@
+REGISTRO DE SALIDAS DEL TERMINAL - Fotometro, Grupo 1
+Extracto de salidas reales pegadas durante las pruebas. Hora de Chile = hora en que se compartieron.
+Se omiten comandos largos, nombre de usuario y partes repetidas (marcadas con [...]).
+No hay calibraciones ni mediciones de muestras porque no se lograron.
+
+--- 27/11 09:36 | I2C pines 8/9 y 9/8: sin respuesta ---
+[]
+[]
+
+--- 27/11 09:37 | I2C pines 5/6, cables directos: 60 y direcciones falsas ---
+[60, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110]
+
+--- 27/11 11:41 | Pantalla directa: mayoria de intentos OK ---
+intento 0 OK
+intento 1 OK
+intento 2 OK
+intento 3 error [Errno 19] ENODEV
+intento 4 OK
+intento 5 error [Errno 19] ENODEV
+intento 6 OK
+intento 7 OK
+intento 8 OK
+intento 9 OK
+intento 10 OK
+intento 11 OK
+intento 12 OK
+intento 13 OK
+intento 14 OK
+intento 15 OK
+intento 16 OK
+intento 17 OK
+intento 18 OK
+intento 19 OK
+intento 20 OK
+intento 21 OK
+
+--- 27/11 11:57 | Pantalla en la placa: OK ---
+intento 0 error [Errno 19] ENODEV
+intento 1 OK
+intento 2 OK
+intento 3 OK
+intento 4 OK
+intento 5 OK
+intento 6 OK
+intento 7 OK
+intento 8 OK
+intento 9 OK
+intento 10 OK
+intento 11 OK
+intento 12 OK
+intento 13 OK
+intento 14 OK
+intento 15 OK
+intento 16 OK
+intento 17 OK
+intento 18 OK
+intento 19 OK
+
+--- 27/11 12:14 | Programa sin sensor alimentado: r, m, c ---
+Connected to MicroPython at /dev/cu.usbmodem14101
+Use Ctrl-] or Ctrl-x to exit this shell
+h
+c = calibrar (guarda la mediana de V_adc)
+m = medir (indice, categoria y mensajes)
+r = lectura cruda de diagnostico, sin referencia
+h = ayuda; q = salir
+> r
+V_adc (V): 0.003
+V_sensor (V): 0.004
+dispersion (mV): 5.0
+estado: REVISAR SENSOR
+[...]
+V_adc (V): 0.003
+V_sensor (V): 0.004
+dispersion (mV): 6.0
+estado: REVISAR SENSOR
+Referencia no guardada: REVISAR SENSOR
+> q
+MicroPython v1.29.0 on 2026-08-24; ESP32C3 module with ESP32-C3
+Type "help()" for more information.
+
+--- 28/11 09:32 | Sensor sin senal y pantalla sin respuesta ---
+Connected to MicroPython at /dev/cu.usbmodem14101
+Use Ctrl-] or Ctrl-x to exit this shell
+r
+V_adc (V): 0.046
+V_sensor (V): 0.069
+dispersion (mV): 53.0
+estado: REVISAR SENSOR
+OLED no disponible, continuo por consola: [Errno 19] ENODEV
+> r
+V_adc (V): 0.003
+V_sensor (V): 0.004
+dispersion (mV): 2.0
+estado: REVISAR SENSOR
+OLED no disponible, continuo por consola: [Errno 19] ENODEV
+>
+
+--- 28/11 10:00 | Sensor, hueco libre: lectura estable ---
+0 2.595 V
+1 2.597 V
+2 2.596 V
+3 2.597 V
+4 2.597 V
+5 2.597 V
+6 2.597 V
+7 2.596 V
+8 2.597 V
+9 2.595 V
+[... lecturas 10 a 24 entre 2.595 y 2.597 V ...]
+25 2.596 V
+26 2.597 V
+27 2.597 V
+28 2.597 V
+29 2.597 V
+
+--- 28/11 10:05 | Contacto intermitente ---
+0 0.173 V
+1 0.172 V
+2 0.184 V
+3 0.0 V
+4 0.003 V
+5 0.003 V
+6 0.002 V
+7 0.185 V
+8 0.005 V
+9 0.162 V
+10 0.165 V
+11 0.165 V
+[...]
+33 0.178 V
+34 0.178 V
+35 0.003 V
+36 0.178 V
+37 0.184 V
+38 0.002 V
+39 0.003 V
+40 2.599 V
+
+--- 28/11 10:07 | Programa: contacto perdido y lectura no valida marcada OK ---
+Connected to MicroPython at /dev/cu.usbmodem14101
+Use Ctrl-] or Ctrl-x to exit this shell
+r
+V_adc (V): 0.003
+V_sensor (V): 0.004
+dispersion (mV): 3.0
+estado: REVISAR SENSOR
+OLED no disponible, continuo por consola: [Errno 19] ENODEV
+> r
+V_adc (V): 0.185
+V_sensor (V): 0.278
+dispersion (mV): 25.0
+estado: OK
+OLED no disponible, continuo por consola: [Errno 19] ENODEV
+>
+
+--- 30/11 08:51 | I2C inestable ---
+0 INESTABLE: 33 respuestas raras
+1 INESTABLE: 39 respuestas raras
+2 INESTABLE: 40 respuestas raras
+3 INESTABLE: 46 respuestas raras
+4 INESTABLE: 54 respuestas raras
+5 INESTABLE: 46 respuestas raras
+6 INESTABLE: 45 respuestas raras
+7 INESTABLE: 38 respuestas raras
+8 INESTABLE: 26 respuestas raras
+9 INESTABLE: 43 respuestas raras
+10 INESTABLE: 29 respuestas raras
+11 INESTABLE: 31 respuestas raras
+12 SIN CONEXION
+13 FALLA AL ESCRIBIR [Errno 19] ENODEV
+14 INESTABLE: 33 respuestas raras
+^X15 INESTABLE: 21 respuestas raras
+^]16 INESTABLE: 29 respuestas raras
+17 INESTABLE: 29 respuestas raras
+
+--- 30/11 17:45 | Puente en diodo, luz del sensor apagada ---
+0 0.033 V
+1 0.033 V
+2 0.032 V
+3 0.033 V
+4 0.032 V
+5 0.033 V
+6 0.032 V
+7 0.033 V
+8 0.032 V
+9 0.033 V
+10 0.032 V
+11 0.031 V
+12 0.031 V
+13 0.033 V
+14 0.033 V
+15 0.033 V
+16 0.031 V
+17 0.033 V
+18 0.031 V
+19 0.032 V
+
+--- 30/11 18:43 | Reinicio por caida de voltaje ---
+Fotometro de turbidez relativa
+> E BOD: Brownout detector was triggered
+Fotometro de turbidez relativa
+
+--- 30/11 18:53 | Pantalla sin respuesta al final del dia ---
+/dev/cu.BLTH None 0000:0000 None None
+/dev/cu.Bluetooth-Incoming-Port None 0000:0000 None None
+intento 0 error [Errno 19] ENODEV
+intento 1 error [Errno 19] ENODEV
+intento 2 error [Errno 19] ENODEV
+intento 3 error [Errno 19] ENODEV
+intento 4 error [Errno 19] ENODEV
+intento 5 error [Errno 19] ENODEV
+intento 6 error [Errno 19] ENODEV
+intento 7 error [Errno 19] ENODEV
+intento 8 error [Errno 19] ENODEV
+intento 9 error [Errno 19] ENODEV
