@@ -1,0 +1,3 @@
+- SH1106: https://cdn.velleman.eu/downloads/29/infosheets/sh1106_datasheet.pdf
+- ESP32-C3 SuperMini: https://randomnerdtutorials.com/getting-started-esp32-c3-super-mini/
+- Sensor de turbidez marcado "202111224": sin hoja de datos propia identificada.
